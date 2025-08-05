@@ -6,8 +6,8 @@ export const QRCode = () => {
     
     const [img,setImg]=useState("");
     const[loading,setLoading]=useState(false);
-    const[qrData, setQrData]=useState("https://mail.google.com/mail/u/0/#inbox");
-    const[qrSize, setQrSize]=useState("150");
+    const[qrData, setQrData]=useState("");
+    const[qrSize, setQrSize]=useState("");
     async function generateQR(){
         setLoading(true);
         try{
